@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorites</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>❤️ My Favorite Stories</h1>
+
+    <nav>
+        <a href="index.html">🏠 Home</a>
+    </nav>
+</header>
+
+<section class="cards" id="favoriteContainer">
+
+</section>
+
+<script>
+
+let favorites = JSON.parse(localStorage.getItem("favorites")) || [];
+
+let container = document.getElementById("favoriteContainer");
+
+displayFavorites();
+
+function displayFavorites(){
+
+    container.innerHTML="";
+
+    if(favorites.length===0){
+
+        container.innerHTML=`
+        <div class="card">
+            <h2>No Favorite Stories Yet ❤️</h2>
+            <p>Add stories to your favorites.</p>
+        </div>
+        `;
+
+        return;
+    }
+
+    favorites.forEach((story,index)=>{
+
+        container.innerHTML += `
+
+        <div class="card">
+
+            <h2>${story.title}</h2>
+
+            <p>${story.description}</p>
+
+            <a href="${story.link}" class="btn">
+                📖 Read Story
+            </a>
+
+            <br><br>
+
+            <button class="fav-btn" onclick="removeFavorite(${index})">
+                ❌ Remove
+            </button>
+
+        </div>
+
+        `;
+
+    });
+
+}
+
+function removeFavorite(index){
+
+    favorites.splice(index,1);
+
+    localStorage.setItem("favorites",JSON.stringify(favorites));
+
+    displayFavorites();
+
+}
+
+</script>
+
+</body>
+</html>

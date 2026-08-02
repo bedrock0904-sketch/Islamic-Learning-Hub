@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Sahaba</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>⭐ Sahaba (R.A.)</h1>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="prophets.html">Prophets</a>
+
+<a href="sahaba.html">Sahaba</a>
+
+<a href="kids.html">Kids Stories</a>
+
+<a href="quiz.html">Quiz</a>
+
+<a href="favorites.html"> Favorites</a>
+</nav>
+
+</header>
+
+<section class="cards">
+
+<div class="card">
+
+<h3>⭐ Abu Bakr Siddique (R.A)</h3>
+
+<p>First Caliph.</p>
+
+<a href="abubakr.html" class="btn">Read Story</a>
+
+<button class="fav-btn"
+onclick="addToFavorites(
+'Abu Bakr Siddique (R.A)',
+'abubakr.html',
+'First Caliph.'
+)">
+❤️Favorites
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>⭐ Umar bin Al-Khattab (R.A)</h3>
+
+<p>Known for justice.</p>
+
+<a href="umar.html" class="btn">Read Story</a>
+
+<button class="fav-btn"
+onclick="addToFavorites(
+'Umar bin Al-Khattab (R.A)',
+'umar.html',
+'Known for justice.'
+)">
+❤️Favorites
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>⭐ Usman bin Affan (R.A)</h3>
+
+<p>The third Caliph.</p>
+
+<a href="usman.html" class="btn">Read Story</a>
+
+<button class="fav-btn"
+onclick="addToFavorites(
+'Usman bin Affan (R.A)',
+'usman.html',
+'The third Caliph.'
+)">
+❤️Favorites
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>⭐ Ali bin Abi Talib (R.A)</h3>
+
+<p>Courage and wisdom.</p>
+
+<a href="ali.html" class="btn">Read Story</a>
+
+<button class="fav-btn"
+onclick="addToFavorites(
+'Ali bin Abi Talib (R.A)',
+'ali.html',
+'Courage and wisdom.'
+)">
+❤️Favorites
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>⭐ Talha bin Ubaidullah (R.A)</h3>
+
+<p>Fourth Caliph.</p>
+
+<a href="talha.html" class="btn">Read Story</a>
+
+<button class="fav-btn"
+onclick="addToFavorites(
+'Talha bin Ubaidullah (R.A)',
+'talha.html',
+'Fourth Caliph.'
+)">
+❤️Favorites
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>⭐ Zubair bin Awwam (R.A)</h3>
+
+<p>The cousin of the Prophet.</p>
+
+<a href="zubair.html" class="btn">Read Story</a>
+
+<button class="fav-btn"
+onclick="addToFavorites(
+'Zubair bin Awwam (R.A)',
+'zubair.html',
+'The cousin of the Prophet.'
+)">
+❤️Favorites
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>⭐ Sa'ad bin Abi Waqas (R.A)</h3>
+
+<p>The first archer in Islam.</p>
+
+<a href="saad.html" class="btn">Read Story</a>
+
+<button class="fav-btn"
+onclick="addToFavorites(
+'Saad bin Abi Waqas (R.A)',
+'saad.html',
+'The first archer in Islam.'
+)">
+❤️Favorites
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>⭐ Sa'id bin Zayd (R.A)</h3>
+
+<p>One of the earliest converts to Islam.</p>
+
+<a href="saeed.html" class="btn">Read Story</a>
+
+<button class="fav-btn"
+onclick="addToFavorites(
+'Said bin Zayd (R.A)',
+'saeed.html',
+'One of the earliest converts to Islam.'
+)">
+❤️Favorites
+</button>
+</div>
+
+<div class="card">
+
+<h3>⭐ Abdur Rahman bin Auf (R.A)</h3>
+
+<p>A wealthy merchant Sahabi.</p>
+
+<a href="abdur.html" class="btn">Read Story</a>
+
+<button class="fav-btn"
+onclick="addToFavorites(
+'Abdur Rahman bin Auf (R.A)',
+'abdur.html',
+'A wealthy merchant Sahabi.'
+)">
+❤️Favorites
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>⭐ Abu Ubaidah bin al-Jarrah (R.A)</h3>
+
+<p>The Trustworthy of this Ummah.</p>
+
+<a href="abu.html" class="btn">Read Story</a>
+
+<button class="fav-btn"
+onclick="addToFavorites(
+'Abu Ubaidah bin al-Jarrah (R.A)',
+'abu.html',
+'The Trustworthy of this Ummah.'
+)">
+❤️Favorites
+</button>
+
+</div>
+
+</section>
+
+<script>
+
+function addToFavorites(title, link, description){
+
+    let favorites = JSON.parse(localStorage.getItem("favorites")) || [];
+
+    // Check duplicate
+    let exists = favorites.some(item => item.title === title);
+
+    if(exists){
+        alert("This story is already in Favorites ❤️");
+        return;
+    }
+
+    favorites.push({
+        title: title,
+        link: link,
+        description: description
+    });
+
+    localStorage.setItem("favorites", JSON.stringify(favorites));
+
+    alert(title + " added to Favorites ❤️");
+
+}
+
+</script>
+
+</body>
+
+</html>

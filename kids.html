@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Kids Stories</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>❤️ Kids Moral Stories</h1>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="prophets.html">Prophets</a>
+
+<a href="sahaba.html">Sahaba</a>
+
+<a href="kids.html">Kids Stories</a>
+
+<a href="quiz.html">Quiz</a>
+
+<a href="favorites.html"> Favorites</a>
+
+</nav>
+
+</header>
+
+<section class="cards">
+
+<div class="card">
+
+<h3>😊 Honesty</h3>
+
+<p>Always tell the truth.</p>
+
+<a href="honesty.html" class="btn">Read Story</a>
+
+<button class="fav-btn"
+onclick="addToFavorites(
+'😊 Honesty',
+'honesty.html',
+'Always tell the truth.'
+)">
+❤️ Favorite
+</button>
+</div>
+
+<div class="card">
+
+<h3>❤️ Kindness</h3>
+
+<p>Help everyone.</p>
+
+<a href="kindness.html" class="btn">Read Story</a>
+
+<button class="fav-btn"
+onclick="addToFavorites(
+'❤️ Kindness',
+'kindness.html',
+'Help everyone.'
+)">
+❤️ Favorite
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>🙏 Respect</h3>
+
+<p>Respect parents and elders.</p>
+
+<a href="respect.html" class="btn">Read Story</a>
+
+<button class="fav-btn"
+onclick="addToFavorites(
+'🙏 Respect',
+'respect.html',
+'Respect parents and elders.'
+)">
+❤️ Favorite
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>🤝 Sharing</h3>
+
+<p>Share with others.</p>
+
+<a href="sharing.html" class="btn">Read Story</a>
+
+<button class="fav-btn"
+onclick="addToFavorites(
+'🤝 Sharing',
+'sharing.html',
+'Share with others'
+)">
+❤️Favorites
+</button>
+
+
+</div>
+
+</section>
+
+<script>
+function addToFavorites(title, link, description){
+
+let favorites = JSON.parse(localStorage.getItem("favorites")) || [];
+
+favorites.push({
+title: title,
+link: link,
+description: description
+});
+
+localStorage.setItem("favorites", JSON.stringify(favorites));
+
+alert("Added to Favorites ❤️");
+}
+</script>
+</body>
+
+</html>

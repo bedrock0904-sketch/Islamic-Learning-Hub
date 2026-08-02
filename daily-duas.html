@@ -1,0 +1,2321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Duas | Islamic Learning Hub</title>
+
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+}
+
+header{
+    background:#0b7a5a;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:30px auto;
+}
+
+.search-box{
+    width:100%;
+    padding:15px;
+    border:2px solid #0b7a5a;
+    border-radius:10px;
+    margin-bottom:25px;
+    font-size:16px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h2{
+    color:#0b7a5a;
+    margin-bottom:10px;
+}
+
+.arabic{
+    font-size:28px;
+    text-align:right;
+    margin:20px 0;
+}
+
+.trans{
+    color:#555;
+    margin-bottom:15px;
+}
+
+.translation{
+    margin-bottom:15px;
+}
+
+button{
+    background:#0b7a5a;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#085a43;
+}
+
+footer{
+    margin-top:40px;
+    background:#0b7a5a;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+.home-btn{
+    position:absolute;
+    top:20px;
+    left:20px;
+    background:#146d17;
+    color:#ffffff;
+    text-decoration:none;
+    padding:12px 22px;
+    border-radius:30px;
+    font-weight:bold;
+    font-size:16px;
+    box-shadow:0 4px 10px rgba(0,0,0,.3);
+    transition:0.3s;
+}
+
+.home-btn:hover{
+    background:#ffffff;
+    color:#146d17;
+}
+
+header{
+    position:relative;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<a href="index.html" class="home-btn">🏠 Home</a>
+
+<h1>🤲 Daily Duas</h1>
+
+<p>Learn Authentic Daily Duas</p>
+
+</header>
+
+<div class="container">
+
+<input type="text" id="search" class="search-box" placeholder="Search Dua...">
+
+<div class="grid" id="duaList">
+
+
+
+<div class="card">
+<h2>1. Waking Up</h2>
+
+<div class="arabic">
+الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ
+</div>
+
+<div class="trans">
+Alhamdu lillahil-ladhi ahyana ba'da ma amatana wa ilaihin-nushur.
+</div>
+
+<div class="translation">
+All praise is for Allah, who gave us life after causing us to die, and to Him is the resurrection.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 6312</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>2. Before Sleeping</h2>
+
+<div class="arabic">
+بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا
+</div>
+
+<div class="trans">
+Bismika Allahumma amutu wa ahya.
+</div>
+
+<div class="translation">
+In Your Name, O Allah, I die and I live.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 6324</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>3. Before Eating</h2>
+
+<div class="arabic">
+بِسْمِ اللَّهِ
+</div>
+
+<div class="trans">
+Bismillah.
+</div>
+
+<div class="translation">
+In the Name of Allah.
+</div>
+
+<p><strong>Reference:</strong> Jami' al-Tirmidhi 1858</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>4. After Eating</h2>
+
+<div class="arabic">
+الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ
+</div>
+
+<div class="trans">
+Alhamdu lillahil-ladhi at'amani hadha wa razaqanihi min ghayri hawlin minni wa la quwwah.
+</div>
+
+<div class="translation">
+All praise is for Allah who fed me this food and provided it for me without any power or strength from myself.
+</div>
+
+<p><strong>Reference:</strong> Sunan Abi Dawud 4023</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>5. Before Drinking</h2>
+
+<div class="arabic">
+بِسْمِ اللَّهِ
+</div>
+
+<div class="trans">
+Bismillah.
+</div>
+
+<div class="translation">
+In the Name of Allah.
+</div>
+
+<p><strong>Reference:</strong> Sunnah Practice</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>6. After Drinking</h2>
+
+<div class="arabic">
+الْحَمْدُ لِلَّهِ
+</div>
+
+<div class="trans">
+Alhamdu lillah.
+</div>
+
+<div class="translation">
+All praise is for Allah.
+</div>
+
+<p><strong>Reference:</strong> Sunnah Practice</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>7. Before Entering the Bathroom</h2>
+
+<div class="arabic">
+اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ
+</div>
+
+<div class="trans">
+Allahumma inni a'udhu bika minal-khubuthi wal-khaba'ith.
+</div>
+
+<div class="translation">
+O Allah, I seek refuge in You from the male and female devils.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 142</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>8. After Leaving the Bathroom</h2>
+
+<div class="arabic">
+غُفْرَانَكَ
+</div>
+
+<div class="trans">
+Ghufranak.
+</div>
+
+<div class="translation">
+I seek Your forgiveness.
+</div>
+
+<p><strong>Reference:</strong> Jami' al-Tirmidhi 7</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>9. Before Wudu</h2>
+
+<div class="arabic">
+بِسْمِ اللَّهِ
+</div>
+
+<div class="trans">
+Bismillah.
+</div>
+
+<div class="translation">
+In the Name of Allah.
+</div>
+
+<p><strong>Reference:</strong> Sunan Ibn Majah 397</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>10. After Wudu</h2>
+
+<div class="arabic">
+أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ
+</div>
+
+<div class="trans">
+Ashhadu an la ilaha illallahu wahdahu la sharika lah, wa ashhadu anna Muhammadan abduhu wa rasuluh. Allahumma aj'alni minat-tawwabina waj'alni minal-mutatahhirin.
+</div>
+
+<div class="translation">
+I bear witness that there is no deity except Allah alone with no partner, and I bear witness that Muhammad is His servant and Messenger. O Allah, make me among those who constantly repent and make me among those who purify themselves.
+</div>
+
+<p><strong>Reference:</strong> Jami' al-Tirmidhi 55</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+<!-- ==========================
+PART 2 (Duas 11–20)
+========================== -->
+
+<div class="card">
+<h2>11. Entering the Mosque</h2>
+
+<div class="arabic">
+بِسْمِ اللَّهِ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ، اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ
+</div>
+
+<div class="trans">
+Bismillah, was-salatu was-salamu 'ala Rasulillah. Allahumma iftah li abwaba rahmatik.
+</div>
+
+<div class="translation">
+In the Name of Allah. Peace and blessings be upon the Messenger of Allah. O Allah, open for me the gates of Your mercy.
+</div>
+
+<p><strong>Reference:</strong> Sahih Muslim 713</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>12. Leaving the Mosque</h2>
+
+<div class="arabic">
+بِسْمِ اللَّهِ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ
+</div>
+
+<div class="trans">
+Bismillah, was-salatu was-salamu 'ala Rasulillah. Allahumma inni as'aluka min fadlik.
+</div>
+
+<div class="translation">
+In the Name of Allah. Peace and blessings be upon the Messenger of Allah. O Allah, I ask You for Your bounty.
+</div>
+
+<p><strong>Reference:</strong> Sahih Muslim 713</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>13. Entering the Home</h2>
+
+<div class="arabic">
+بِسْمِ اللَّهِ وَلَجْنَا، وَبِسْمِ اللَّهِ خَرَجْنَا، وَعَلَى رَبِّنَا تَوَكَّلْنَا
+</div>
+
+<div class="trans">
+Bismillahi walajna, wa bismillahi kharajna, wa 'ala Rabbina tawakkalna.
+</div>
+
+<div class="translation">
+In the Name of Allah we enter, in the Name of Allah we leave, and upon our Lord we place our trust.
+</div>
+
+<p><strong>Reference:</strong> Sunan Abi Dawud 5096</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>14. Leaving the Home</h2>
+
+<div class="arabic">
+بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ
+</div>
+
+<div class="trans">
+Bismillah, tawakkaltu 'alallah, la hawla wa la quwwata illa billah.
+</div>
+
+<div class="translation">
+In the Name of Allah, I place my trust in Allah. There is no power and no strength except with Allah.
+</div>
+
+<p><strong>Reference:</strong> Sunan Abi Dawud 5095</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>15. Before Travelling</h2>
+
+<div class="arabic">
+ سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ
+</div>
+
+<div class="trans">
+Subhanalladhi sakhkhara lana hadha wa ma kunna lahu muqrinin wa inna ila Rabbina lamunqalibun.
+</div>
+
+<div class="translation">
+Glory be to Him who has subjected this to us, though we could never have controlled it, and surely to our Lord we will return.
+</div>
+
+<p><strong>Reference:</strong> Surah Az-Zukhruf (43:13-14)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>16. Returning from Travel</h2>
+
+<div class="arabic">
+آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ
+</div>
+
+<div class="trans">
+Ayibuna ta'ibuna 'abiduna li Rabbina hamidun.
+</div>
+
+<div class="translation">
+We return, repenting, worshipping, and praising our Lord.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 1797</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>17. Entering the Market</h2>
+
+<div class="arabic">
+لَا إِلٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيِي وَيُمِيتُ، وَهُوَ حَيٌّ لَا يَمُوتُ، بِيَدِهِ الْخَيْرُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
+</div>
+
+<div class="trans">
+La ilaha illallahu wahdahu la sharika lah, lahul mulku wa lahul hamd, yuhyi wa yumit, wa huwa hayyun la yamut, biyadihil khayr, wa huwa 'ala kulli shay'in qadir.
+</div>
+
+<div class="translation">
+There is no god except Allah alone with no partner. His is the kingdom and all praise. He gives life and causes death. He is Ever-Living and never dies. In His Hand is all good, and He has power over everything.
+</div>
+
+<p><strong>Reference:</strong> Jami' al-Tirmidhi 3428 (graded weak by many hadith scholars)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>18. Wearing New Clothes</h2>
+
+<div class="arabic">
+اللَّهُمَّ لَكَ الْحَمْدُ، أَنْتَ كَسَوْتَنِيهِ، أَسْأَلُكَ مِنْ خَيْرِهِ وَخَيْرِ مَا صُنِعَ لَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّهِ وَشَرِّ مَا صُنِعَ لَهُ
+</div>
+
+<div class="trans">
+Allahumma lakal hamd, anta kasawtanihi, as'aluka min khayrihi wa khayri ma suni'a lah, wa a'udhu bika min sharrihi wa sharri ma suni'a lah.
+</div>
+
+<div class="translation">
+O Allah, all praise belongs to You. You have clothed me with this garment. I ask You for its goodness and the goodness for which it was made, and I seek refuge in You from its evil and the evil for which it was made.
+</div>
+
+<p><strong>Reference:</strong> Sunan Abi Dawud 4020</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>19. Looking in the Mirror</h2>
+
+<div class="arabic">
+اَللّٰهُمَّ أَنْتَ حَسَّنْتَ خَلْقِيْ فَحَسِّنْ خُلُقِيْ
+</div>
+
+<div class="trans">
+Allahumma anta hassanta khalqi, fa hassin khuluqi.
+</div>
+
+<div class="translation">
+O Allah, just as You have made my external features beautiful, make my character beautiful as well.
+</div>
+
+<p><strong>Reference:</strong> Sahih Ibn Hibban 959</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>20. Before Studying</h2>
+
+<div class="arabic">
+رَبِّ زِدْنِي عِلْمًا
+</div>
+
+<div class="trans">
+Rabbi zidni ilma.
+</div>
+
+<div class="translation">
+My Lord, increase me in knowledge.
+</div>
+
+<p><strong>Reference:</strong> Surah Ta-Ha (20:114)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+<!-- ==========================
+PART 3 (Duas 21–30)
+Paste inside: <div class="grid" id="duaList">
+========================== -->
+
+<div class="card">
+<h2>21. After Finishing Study</h2>
+
+<div class="arabic">
+الْحَمْدُ لِلَّهِ
+</div>
+
+<div class="trans">
+Alhamdu lillah.
+</div>
+
+<div class="translation">
+All praise is for Allah.
+</div>
+
+<p><strong>Note:</strong> No specific authentic dua is reported from the Prophet ﷺ for finishing study. Praising Allah and making personal dua is recommended.</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>22. Before Starting Work</h2>
+
+<div class="arabic">
+بِسْمِ اللَّهِ
+</div>
+
+<div class="trans">
+Bismillah.
+</div>
+
+<div class="translation">
+In the Name of Allah.
+</div>
+
+<p><strong>Note:</strong> No specific authentic dua is reported for starting work. Beginning with "Bismillah" is from the Sunnah.</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>23. After Completing Work</h2>
+
+<div class="arabic">
+الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ
+</div>
+
+<div class="trans">
+Alhamdu lillahi Rabbil 'Alamin.
+</div>
+
+<div class="translation">
+All praise belongs to Allah, the Lord of all worlds.
+</div>
+
+<p><strong>Note:</strong> No specific authentic dua is reported for completing work.</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>24. When Sneezing</h2>
+
+<div class="arabic">
+الْحَمْدُ لِلَّهِ
+</div>
+
+<div class="trans">
+Alhamdu lillah.
+</div>
+
+<div class="translation">
+All praise is for Allah.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 6221</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>25. Reply to Someone Who Sneezed</h2>
+
+<div class="arabic">
+يَرْحَمُكَ اللَّهُ
+</div>
+
+<div class="trans">
+Yarhamukallah.
+</div>
+
+<div class="translation">
+May Allah have mercy on you.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 6224</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>26. During Rain</h2>
+
+<div class="arabic">
+اللَّهُمَّ صَيِّبًا نَافِعًا
+</div>
+
+<div class="trans">
+Allahumma sayyiban nafi'a.
+</div>
+
+<div class="translation">
+O Allah, make it beneficial rain.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 1032</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>27. When Hearing Thunder</h2>
+
+<div class="arabic">
+سُبْحَانَ الَّذِي يُسَبِّحُ الرَّعْدُ بِحَمْدِهِ وَالْمَلَائِكَةُ مِنْ خِيفَتِهِ
+</div>
+
+<div class="trans">
+Subhanalladhi yusabbihur-ra'du bihamdihi wal-mala'ikatu min khifatih.
+</div>
+
+<div class="translation">
+Glory be to the One Whom the thunder glorifies with His praise, and so do the angels out of fear of Him.
+</div>
+
+<p><strong>Reference:</strong> Al-Muwatta of Imam Malik</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>28. When Strong Wind Blows</h2>
+
+<div class="arabic">
+اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا وَخَيْرَ مَا فِيهَا وَخَيْرَ مَا أُرْسِلَتْ بِهِ، وَأَعُوذُ بِكَ مِنْ شَرِّهَا وَشَرِّ مَا فِيهَا وَشَرِّ مَا أُرْسِلَتْ بِهِ
+</div>
+
+<div class="trans">
+Allahumma inni as'aluka khayraha wa khayra ma fiha wa khayra ma ursilat bihi, wa a'udhu bika min sharriha wa sharri ma fiha wa sharri ma ursilat bihi.
+</div>
+
+<div class="translation">
+O Allah, I ask You for its goodness, the goodness within it, and the goodness with which it has been sent. I seek refuge in You from its evil, the evil within it, and the evil with which it has been sent.
+</div>
+
+<p><strong>Reference:</strong> Sahih Muslim 899</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>29. When Seeing the New Moon</h2>
+
+<div class="arabic">
+اللَّهُمَّ أَهِلَّهُ عَلَيْنَا بِالْأَمْنِ وَالْإِيمَانِ وَالسَّلَامَةِ وَالْإِسْلَامِ، رَبِّي وَرَبُّكَ اللَّهُ
+</div>
+
+<div class="trans">
+Allahumma ahillahu 'alayna bil-amni wal-iman, was-salamati wal-islam. Rabbi wa Rabbukallah.
+</div>
+
+<div class="translation">
+O Allah, let this moon appear over us with security, faith, peace, and Islam. My Lord and your Lord is Allah.
+</div>
+
+<p><strong>Reference:</strong> Jami' al-Tirmidhi 3451</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>30. After a Bad Dream</h2>
+
+<div class="arabic">
+أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ
+</div>
+
+<div class="trans">
+A'udhu billahi minash-shaytanir-rajim.
+</div>
+
+<div class="translation">
+I seek refuge in Allah from Satan, the accursed.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 6986</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+<!-- ==========================
+PART 4 (Duas 31–40)
+Paste inside: <div class="grid" id="duaList">
+========================== -->
+
+<div class="card">
+<h2>31. Protection in the Morning</h2>
+
+<div class="arabic">
+بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ
+</div>
+
+<div class="trans">
+Bismillahil-ladhi la yadurru ma'asmihi shay'un fil-ardi wa la fis-sama'i wa Huwas-Sami'ul-'Alim.
+</div>
+
+<div class="translation">
+In the Name of Allah, with Whose Name nothing in the earth or the heavens can cause harm. He is the All-Hearing, the All-Knowing.
+</div>
+
+<p><strong>Reference:</strong> Sunan Abi Dawud 5088</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>32. Protection in the Evening</h2>
+
+<div class="arabic">
+بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ
+</div>
+
+<div class="trans">
+Bismillahil-ladhi la yadurru ma'asmihi shay'un fil-ardi wa la fis-sama'i wa Huwas-Sami'ul-'Alim.
+</div>
+
+<div class="translation">
+In the Name of Allah, with Whose Name nothing in the earth or the heavens can cause harm. He is the All-Hearing, the All-Knowing.
+</div>
+
+<p><strong>Reference:</strong> Sunan Abi Dawud 5088</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>33. Seeking Forgiveness (Istighfar)</h2>
+
+<div class="arabic">
+أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ
+</div>
+
+<div class="trans">
+Astaghfirullaha wa atubu ilayh.
+</div>
+
+<div class="translation">
+I seek Allah's forgiveness and I turn to Him in repentance.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 6307</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>34. Asking for Guidance</h2>
+
+<div class="arabic">
+اللَّهُمَّ اهْدِنِي وَسَدِّدْنِي
+</div>
+
+<div class="trans">
+Allahumma ihdini wa saddidni.
+</div>
+
+<div class="translation">
+O Allah, guide me and keep me steadfast on the right path.
+</div>
+
+<p><strong>Reference:</strong> Sahih Muslim 2725</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>35. Asking for Knowledge</h2>
+
+<div class="arabic">
+رَبِّ زِدْنِي عِلْمًا
+</div>
+
+<div class="trans">
+Rabbi zidni ilma.
+</div>
+
+<div class="translation">
+My Lord, increase me in knowledge.
+</div>
+
+<p><strong>Reference:</strong> Surah Ta-Ha (20:114)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>36. Asking for Patience</h2>
+
+<div class="arabic">
+رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ
+</div>
+
+<div class="trans">
+Rabbana afrigh 'alayna sabran wa thabbit aqdamana wansurna 'alal qawmil kafirin.
+</div>
+
+<div class="translation">
+Our Lord, pour upon us patience, make our feet firm, and grant us victory over the disbelieving people.
+</div>
+
+<p><strong>Reference:</strong> Surah Al-Baqarah (2:250)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>37. Asking for Good Health</h2>
+
+<div class="arabic">
+اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ
+</div>
+
+<div class="trans">
+Allahumma inni as'alukal 'afwa wal 'afiyah.
+</div>
+
+<div class="translation">
+O Allah, I ask You for pardon and good health.
+</div>
+
+<p><strong>Reference:</strong> Jami' al-Tirmidhi 3514</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>38. Asking for Halal Sustenance</h2>
+
+<div class="arabic">
+اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ
+</div>
+
+<div class="trans">
+Allahummakfini bihalalika 'an haramika wa aghnini bifadlika 'amman siwak.
+</div>
+
+<div class="translation">
+O Allah, suffice me with what You have made lawful instead of what You have forbidden, and make me independent by Your bounty from everyone besides You.
+</div>
+
+<p><strong>Reference:</strong> Jami' al-Tirmidhi 3563</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>39. For Parents</h2>
+
+<div class="arabic">
+رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا
+</div>
+
+<div class="trans">
+Rabbir hamhuma kama rabbayani saghira.
+</div>
+
+<div class="translation">
+My Lord, have mercy upon them as they brought me up when I was young.
+</div>
+
+<p><strong>Reference:</strong> Surah Al-Isra (17:24)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>40. For Family</h2>
+
+<div class="arabic">
+رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا
+</div>
+
+<div class="trans">
+Rabbana hab lana min azwajina wa dhurriyyatina qurrata a'yunin waj'alna lil-muttaqina imama.
+</div>
+
+<div class="translation">
+Our Lord, grant us from our spouses and children comfort to our eyes, and make us leaders of the righteous.
+</div>
+
+<p><strong>Reference:</strong> Surah Al-Furqan (25:74)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+<!-- ==========================
+PART 5 (Duas 41–50)
+Paste inside: <div class="grid" id="duaList">
+========================== -->
+
+<div class="card">
+<h2>41. For Children</h2>
+
+<div class="arabic">
+رَبِّ هَبْ لِي مِنَ الصَّالِحِينَ
+</div>
+
+<div class="trans">
+Rabbi hab li minas-salihin.
+</div>
+
+<div class="translation">
+My Lord, grant me righteous children.
+</div>
+
+<p><strong>Reference:</strong> Surah As-Saffat (37:100)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>42. For the Deceased</h2>
+
+<div class="arabic">
+اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ
+</div>
+
+<div class="trans">
+Allahummaghfir lahu warhamhu wa 'afihi wa'fu 'anhu.
+</div>
+
+<div class="translation">
+O Allah, forgive him, have mercy on him, grant him well-being, and pardon him.
+</div>
+
+<p><strong>Reference:</strong> Sahih Muslim 963</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>43. Visiting a Sick Person</h2>
+
+<div class="arabic">
+لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ
+</div>
+
+<div class="trans">
+La ba'sa tahurun in sha' Allah.
+</div>
+
+<div class="translation">
+Do not worry. It is a purification, if Allah wills.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 5662</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>44. When Sick</h2>
+
+<div class="arabic">
+اللَّهُمَّ رَبَّ النَّاسِ أَذْهِبِ الْبَأْسَ اشْفِ أَنْتَ الشَّافِي لَا شِفَاءَ إِلَّا شِفَاؤُكَ شِفَاءً لَا يُغَادِرُ سَقَمًا
+</div>
+
+<div class="trans">
+Allahumma Rabban-nas adhhibil-ba's, ishfi anta ash-Shafi, la shifa'a illa shifa'uka, shifa'an la yughadiru saqama.
+</div>
+
+<div class="translation">
+O Allah, Lord of mankind, remove the illness and grant healing. You are the Healer. There is no healing except Your healing, a healing that leaves behind no sickness.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 5742</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>45. Relief from Anxiety</h2>
+
+<div class="arabic">
+اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ
+</div>
+
+<div class="trans">
+Allahumma inni a'udhu bika minal-hammi wal-hazan.
+</div>
+
+<div class="translation">
+O Allah, I seek refuge in You from anxiety and sorrow.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 2893</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>46. Relief from Sadness</h2>
+
+<div class="arabic">
+حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ
+</div>
+
+<div class="trans">
+Hasbiyallahu la ilaha illa Huwa, 'alayhi tawakkaltu wa Huwa Rabbul-'Arshil-'Azim.
+</div>
+
+<div class="translation">
+Allah is sufficient for me. There is no god except Him. In Him I place my trust, and He is the Lord of the Mighty Throne.
+</div>
+
+<p><strong>Reference:</strong> Surah At-Tawbah (9:129)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>47. Relief from Debt</h2>
+
+<div class="arabic">
+اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ
+</div>
+
+<div class="trans">
+Allahummakfini bihalalika 'an haramika wa aghnini bifadlika 'amman siwak.
+</div>
+
+<div class="translation">
+O Allah, suffice me with what You have made lawful instead of what You have forbidden, and enrich me by Your bounty so that I need no one besides You.
+</div>
+
+<p><strong>Reference:</strong> Jami' al-Tirmidhi 3563</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>48. Relief from Hardship</h2>
+
+<div class="arabic">
+لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ
+</div>
+
+<div class="trans">
+La ilaha illa Anta, Subhanaka inni kuntu minaz-zalimin.
+</div>
+
+<div class="translation">
+There is no god except You. Glory be to You. Indeed, I have been among the wrongdoers.
+</div>
+
+<p><strong>Reference:</strong> Surah Al-Anbiya (21:87)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>49. Before an Exam</h2>
+
+<div class="arabic">
+رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ۝ وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي ۝ يَفْقَهُوا قَوْلِي
+</div>
+
+<div class="trans">
+Rabbi ishrah li sadri, wa yassir li amri, wahlul 'uqdatan min lisani, yafqahu qawli.
+</div>
+
+<div class="translation">
+My Lord, expand my chest, ease my task for me, untie the knot from my tongue so that they may understand my speech.
+</div>
+
+<p><strong>Reference:</strong> Surah Ta-Ha (20:25–28)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>50. After Success</h2>
+
+<div class="arabic">
+الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ
+</div>
+
+<div class="trans">
+Alhamdu lillahi Rabbil-'Alamin.
+</div>
+
+<div class="translation">
+All praise belongs to Allah, the Lord of all the worlds.
+</div>
+
+<p><strong>Note:</strong> No specific authentic dua is reported for "after success." Saying <em>Alhamdulillah</em> to thank Allah is from the Sunnah.</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+<!-- ==========================
+PART 6 (Duas 51–60)
+Paste inside: <div class="grid" id="duaList">
+========================== -->
+
+<div class="card">
+<h2>51. Before Making a Decision (Istikharah)</h2>
+
+<div class="arabic">
+اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ...
+</div>
+
+<div class="trans">
+Allahumma inni astakhiruka bi 'ilmika, wa astaqdiruka bi qudratika, wa as'aluka min fadlikal-'azim...
+</div>
+
+<div class="translation">
+O Allah, I seek the better choice through Your knowledge, I seek ability through Your power, and I ask You from Your immense bounty...
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 1166 (Salat al-Istikharah)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>52. Before Marriage</h2>
+
+<div class="arabic">
+رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا
+</div>
+
+<div class="trans">
+Rabbana hab lana min azwajina wa dhurriyyatina qurrata a'yunin waj'alna lil-muttaqina imama.
+</div>
+
+<div class="translation">
+Our Lord, grant us from our spouses and children comfort to our eyes and make us leaders of the righteous.
+</div>
+
+<p><strong>Reference:</strong> Surah Al-Furqan (25:74)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>53. For a Righteous Spouse</h2>
+
+<div class="arabic">
+رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا
+</div>
+
+<div class="trans">
+Rabbana hab lana min azwajina wa dhurriyyatina qurrata a'yunin waj'alna lil-muttaqina imama.
+</div>
+
+<div class="translation">
+Our Lord, grant us from our spouses and children comfort to our eyes and make us leaders of the righteous.
+</div>
+
+<p><strong>Reference:</strong> Surah Al-Furqan (25:74)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>54. Before Fasting</h2>
+
+<div class="arabic">
+نَوَيْتُ أَنْ أَصُومَ غَدًا
+</div>
+
+<div class="trans">
+Nawaytu an asuma ghadan.
+</div>
+
+<div class="translation">
+I intend to fast tomorrow.
+</div>
+
+<p><strong>Note:</strong> There is no authentic fixed verbal dua for making the intention of fasting. The intention is in the heart.</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>55. At Iftar</h2>
+
+<div class="arabic">
+ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ
+</div>
+
+<div class="trans">
+Dhahabaz-zama'u wabtallatil-'uruqu wa thabatal-ajru in sha' Allah.
+</div>
+
+<div class="translation">
+The thirst has gone, the veins are moistened, and the reward is confirmed, if Allah wills.
+</div>
+
+<p><strong>Reference:</strong> Sunan Abi Dawud 2357</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>56. During Ramadan</h2>
+
+<div class="arabic">
+اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي
+</div>
+
+<div class="trans">
+Allahumma innaka 'afuwwun tuhibbul-'afwa fa'fu 'anni.
+</div>
+
+<div class="translation">
+O Allah, You are Most Forgiving and You love forgiveness, so forgive me.
+</div>
+
+<p><strong>Reference:</strong> Jami' al-Tirmidhi 3513</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>57. Laylatul Qadr</h2>
+
+<div class="arabic">
+اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي
+</div>
+
+<div class="trans">
+Allahumma innaka 'afuwwun tuhibbul-'afwa fa'fu 'anni.
+</div>
+
+<div class="translation">
+O Allah, You are Most Forgiving and You love forgiveness, so forgive me.
+</div>
+
+<p><strong>Reference:</strong> Jami' al-Tirmidhi 3513</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>58. Before Reciting the Qur'an</h2>
+
+<div class="arabic">
+أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ
+</div>
+
+<div class="trans">
+A'udhu billahi minash-shaytanir-rajim.
+</div>
+
+<div class="translation">
+I seek refuge in Allah from Satan, the accursed.
+</div>
+
+<p><strong>Reference:</strong> Surah An-Nahl (16:98)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>59. After Reciting the Qur'an</h2>
+
+<div class="arabic">
+سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ ۝ وَسَلَامٌ عَلَى الْمُرْسَلِينَ ۝ وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ
+</div>
+
+<div class="trans">
+Subhana Rabbika Rabbil-'izzati 'amma yasifun. Wa salamun 'alal-mursalin. Walhamdu lillahi Rabbil-'alamin.
+</div>
+
+<div class="translation">
+Glory be to your Lord, the Lord of Majesty, above what they attribute to Him. Peace be upon the Messengers. All praise belongs to Allah, Lord of the worlds.
+</div>
+
+<p><strong>Reference:</strong> Surah As-Saffat (37:180–182)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>60. Entering the Graveyard</h2>
+
+<div class="arabic">
+السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لَلَاحِقُونَ، نَسْأَلُ اللَّهَ لَنَا وَلَكُمُ الْعَافِيَةَ
+</div>
+
+<div class="trans">
+As-salamu 'alaykum ahlad-diyari minal-mu'minina wal-muslimin, wa inna in sha' Allah bikum lalaḥiqun. Nas'alullaha lana wa lakumul-'afiyah.
+</div>
+
+<div class="translation">
+Peace be upon you, dwellers of these graves, among the believers and Muslims. Indeed, if Allah wills, we shall join you. We ask Allah for well-being for us and for you.
+</div>
+
+<p><strong>Reference:</strong> Sahih Muslim 975</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+<!-- ==========================
+PART 7 (Duas 61–70)
+Paste inside: <div class="grid" id="duaList">
+========================== -->
+
+<div class="card">
+<h2>61. Before Sleeping on the Right Side</h2>
+
+<div class="arabic">
+ اللَّهُمَّ بِاسْمِكَ أَمُوتُ وَأَحْيَا
+</div>
+
+<div class="trans">
+Allahumma Bismika amutu wa ahya.
+</div>
+
+<div class="translation">
+O Allah,In Your Name, I die and I live.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 6324</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>62. Protection from Shaytan</h2>
+
+<div class="arabic">
+أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ
+</div>
+
+<div class="trans">
+A'udhu billahi minash-Shaytanir-Rajim.
+</div>
+
+<div class="translation">
+I seek refuge in Allah from Satan, the accursed.
+</div>
+
+<p><strong>Reference:</strong> Surah An-Nahl (16:98)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>63. Protection from the Evil Eye</h2>
+
+<div class="arabic">
+أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ
+</div>
+
+<div class="trans">
+A'udhu bi kalimatillahit-tammati min kulli shaytanin wa hammatin wa min kulli 'aynin lammah.
+</div>
+
+<div class="translation">
+I seek refuge in the Perfect Words of Allah from every devil, every harmful creature, and every evil eye.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 3371</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>64. Protection for Children</h2>
+
+<div class="arabic">
+أُعِيذُكُمَا بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ
+</div>
+
+<div class="trans">
+U'idhukuma bi kalimatillahit-tammati min kulli shaytanin wa hammatin wa min kulli 'aynin lammah.
+</div>
+
+<div class="translation">
+I seek Allah's protection for you through His Perfect Words from every devil, every harmful creature, and every evil eye.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 3371</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>65. Before Riding a Vehicle</h2>
+
+<div class="arabic">
+بِسْمِ اللَّهِ ۖ سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ ۝ وَإِنَّا إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ
+</div>
+
+<div class="trans">
+Bismillah. Subhanalladhi sakhkhara lana hadha wa ma kunna lahu muqrinin wa inna ila Rabbina lamunqalibun.
+</div>
+
+<div class="translation">
+In the Name of Allah. Glory be to Him Who has subjected this to us, though we could never have controlled it. Surely to our Lord we will return.
+</div>
+
+<p><strong>Reference:</strong> Surah Az-Zukhruf (43:13–14)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>66. When Hearing the Adhan</h2>
+
+<div class="arabic">
+يَقُولُ مِثْلَ مَا يَقُولُ الْمُؤَذِّنُ
+</div>
+
+<div class="trans">
+Repeat the words of the Mu'adhdhin.
+</div>
+
+<div class="translation">
+Repeat the words of the caller to prayer as he says them.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 611, Sahih Muslim 383</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>67. After the Adhan</h2>
+
+<div class="arabic">
+اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ، وَالصَّلَاةِ الْقَائِمَةِ، آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ، وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ
+</div>
+
+<div class="trans">
+Allahumma Rabba hadhihid-da'watit-tammah, was-salatil-qa'imah, ati Muhammadanil-wasilata wal-fadilah, wab'athhu maqaman mahmudanilladhi wa'adtah.
+</div>
+
+<div class="translation">
+O Allah, Lord of this perfect call and the established prayer, grant Muhammad the highest rank and honor, and raise him to the praised station You have promised him.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 614</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>68. Between Adhan and Iqamah</h2>
+
+<div class="arabic">
+اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي
+</div>
+
+<div class="trans">
+Allahummaghfir li warhamni.
+</div>
+
+<div class="translation">
+O Allah, forgive me and have mercy on me.
+</div>
+
+<p><strong>Reference:</strong> Supplication during this time is encouraged (Sunan Abi Dawud 521).</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>69. Before Salah</h2>
+
+<div class="arabic">
+اللَّهُ أَكْبَرُ
+</div>
+
+<div class="trans">
+Allahu Akbar.
+</div>
+
+<div class="translation">
+Allah is the Greatest.
+</div>
+
+<p><strong>Reference:</strong> Takbirat al-Ihram – Sahih al-Bukhari 789</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>70. After Salah</h2>
+
+<div class="arabic">
+أَسْتَغْفِرُ اللَّهَ
+</div>
+
+<div class="trans">
+Astaghfirullah.
+</div>
+
+<div class="translation">
+I seek Allah's forgiveness.
+</div>
+
+<p><strong>Reference:</strong> Sahih Muslim 591</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+<!-- ==========================
+PART 8 (Duas 71–80)
+Paste inside: <div class="grid" id="duaList">
+========================== -->
+
+<div class="card">
+<h2>71. During Sujood</h2>
+
+<div class="arabic">
+سُبْحَانَ رَبِّيَ الْأَعْلَى
+</div>
+
+<div class="trans">
+Subhana Rabbiyal A'la.
+</div>
+
+<div class="translation">
+Glory is to my Lord, the Most High.
+</div>
+
+<p><strong>Reference:</strong> Sahih Muslim 772</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>72. Tasbih After Salah</h2>
+
+<div class="arabic">
+سُبْحَانَ اللَّهِ ×٣٣<br>
+الْحَمْدُ لِلَّهِ ×٣٣<br>
+اللَّهُ أَكْبَرُ ×٣٤
+</div>
+
+<div class="trans">
+SubhanAllah (33 times)<br>
+Alhamdulillah (33 times)<br>
+Allahu Akbar (34 times)
+</div>
+
+<div class="translation">
+Glory be to Allah (33), All praise is for Allah (33), Allah is the Greatest (34).
+</div>
+
+<p><strong>Reference:</strong> Sahih Muslim 597</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>73. Seeking Allah's Mercy</h2>
+
+<div class="arabic">
+رَبِّ اغْفِرْ لِي وَارْحَمْنِي
+</div>
+
+<div class="trans">
+Rabbighfir li warhamni.
+</div>
+
+<div class="translation">
+My Lord, forgive me and have mercy upon me.
+</div>
+
+<p><strong>Reference:</strong> Sunan Abi Dawud 850</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>74. Asking for Paradise</h2>
+
+<div class="arabic">
+اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ
+</div>
+
+<div class="trans">
+Allahumma inni as'alukal Jannah.
+</div>
+
+<div class="translation">
+O Allah, I ask You for Paradise.
+</div>
+
+<p><strong>Reference:</strong> Sunan Abi Dawud 792</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>75. Seeking Protection from Hell</h2>
+
+<div class="arabic">
+اللَّهُمَّ أَجِرْنِي مِنَ النَّارِ
+</div>
+
+<div class="trans">
+Allahumma ajirni minan-Nar.
+</div>
+
+<div class="translation">
+O Allah, protect me from the Hellfire.
+</div>
+
+<p><strong>Reference:</strong> Sunan Abi Dawud 5079</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>76. Before a Meal with Guests</h2>
+
+<div class="arabic">
+بِسْمِ اللَّهِ
+</div>
+
+<div class="trans">
+Bismillah.
+</div>
+
+<div class="translation">
+In the Name of Allah.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 5376</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>77. For the Host</h2>
+
+<div class="arabic">
+اللَّهُمَّ بَارِكْ لَهُمْ فِيمَا رَزَقْتَهُمْ وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ
+</div>
+
+<div class="trans">
+Allahumma barik lahum fima razaqtahum, waghfir lahum, warhamhum.
+</div>
+
+<div class="translation">
+O Allah, bless them in what You have provided them, forgive them, and have mercy on them.
+</div>
+
+<p><strong>Reference:</strong> Sahih Muslim 2042</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>78. For the Guest</h2>
+
+<div class="arabic">
+اللَّهُمَّ أَطْعِمْ مَنْ أَطْعَمَنِي وَاسْقِ مَنْ سَقَانِي
+</div>
+
+<div class="trans">
+Allahumma at'im man at'amani wasqi man saqani.
+</div>
+
+<div class="translation">
+O Allah, feed the one who fed me and give drink to the one who gave me drink.
+</div>
+
+<p><strong>Reference:</strong> Sahih Muslim 2055</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>79. Congratulating a Newly Married Couple</h2>
+
+<div class="arabic">
+بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+</div>
+
+<div class="trans">
+Barakallahu laka wa baraka 'alayka wa jama'a baynakuma fi khayr.
+</div>
+
+<div class="translation">
+May Allah bless you, shower His blessings upon you, and unite you both in goodness.
+</div>
+
+<p><strong>Reference:</strong> Jami' al-Tirmidhi 1091</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>80. For a Newborn Child</h2>
+
+<div class="arabic">
+بَارَكَ اللَّهُ لَكَ فِي الْمَوْهُوبِ لَكَ وَشَكَرْتَ الْوَاهِبَ وَبَلَغَ أَشُدَّهُ وَرُزِقْتَ بِرَّهُ
+</div>
+
+<div class="trans">
+Barakallahu laka fil-mawhubi lak, wa shakartal-Wahib, wa balagha ashuddahu, wa ruziqta birrah.
+</div>
+
+<div class="translation">
+May Allah bless you in the child He has gifted you. May you thank the Giver, may the child reach maturity, and may you be granted his or her righteousness.
+</div>
+
+<p><strong>Reference:</strong> Reported from early scholars (commonly used congratulatory supplication).</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+<!-- ==========================
+PART 9 (Duas 81–90)
+Paste inside: <div class="grid" id="duaList">
+========================== -->
+
+<div class="card">
+<h2>81. Visiting Relatives</h2>
+
+<div class="arabic">
+رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ
+</div>
+
+<div class="trans">
+Rabbi-ghfir li wa liwalidayya wa lil-mu'minin.
+</div>
+
+<div class="translation">
+My Lord, forgive me, my parents, and all the believing men and women.
+</div>
+
+<p><strong>Reference:</strong> Surah Ibrahim (14:41)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>82. Greeting Another Muslim</h2>
+
+<div class="arabic">
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ
+</div>
+
+<div class="trans">
+As-Salamu 'Alaikum wa Rahmatullahi wa Barakatuh.
+</div>
+
+<div class="translation">
+Peace, mercy, and blessings of Allah be upon you.
+</div>
+
+<p><strong>Reference:</strong> Sahih Muslim 54</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>83. Replying to Salam</h2>
+
+<div class="arabic">
+وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ
+</div>
+
+<div class="trans">
+Wa 'Alaikumus Salam wa Rahmatullahi wa Barakatuh.
+</div>
+
+<div class="translation">
+And upon you be peace, mercy, and blessings of Allah.
+</div>
+
+<p><strong>Reference:</strong> Surah An-Nisa (4:86)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>84. Before Giving Charity</h2>
+
+<div class="arabic">
+بِسْمِ اللَّهِ
+</div>
+
+<div class="trans">
+Bismillah.
+</div>
+
+<div class="translation">
+In the Name of Allah.
+</div>
+
+<p><strong>Note:</strong> There is no specific authentic dua before giving charity. Begin with sincerity and in the Name of Allah.</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>85. After Giving Charity</h2>
+
+<div class="arabic">
+رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ
+</div>
+
+<div class="trans">
+Rabbana taqabbal minna innaka Antas-Sami'ul-'Alim.
+</div>
+
+<div class="translation">
+Our Lord, accept this from us. Indeed, You are the All-Hearing, the All-Knowing.
+</div>
+
+<p><strong>Reference:</strong> Surah Al-Baqarah (2:127)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>86. Before Business</h2>
+
+<div class="arabic">
+بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ
+</div>
+
+<div class="trans">
+Bismillah, tawakkaltu 'alallah.
+</div>
+
+<div class="translation">
+In the Name of Allah, I place my trust in Allah.
+</div>
+
+<p><strong>Note:</strong> No specific authentic dua is reported for starting business.</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>87. After Business</h2>
+
+<div class="arabic">
+الْحَمْدُ لِلَّهِ
+</div>
+
+<div class="trans">
+Alhamdu lillah.
+</div>
+
+<div class="translation">
+All praise is for Allah.
+</div>
+
+<p><strong>Note:</strong> Thank Allah after completing lawful work or business.</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>88. Before Planting or Farming</h2>
+
+<div class="arabic">
+بِسْمِ اللَّهِ
+</div>
+
+<div class="trans">
+Bismillah.
+</div>
+
+<div class="translation">
+In the Name of Allah.
+</div>
+
+<p><strong>Note:</strong> There is no specific authentic dua reported for planting. Begin with the Name of Allah.</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>89. During Drought</h2>
+
+<div class="arabic">
+اللَّهُمَّ اسْقِنَا غَيْثًا مُغِيثًا مَرِيئًا مَرِيعًا نَافِعًا غَيْرَ ضَارٍّ
+</div>
+
+<div class="trans">
+Allahummasqina ghaythan mughithan mari'an mari'an nafi'an ghayra darr.
+</div>
+
+<div class="translation">
+O Allah, send us abundant, beneficial rain that brings relief and causes no harm.
+</div>
+
+<p><strong>Reference:</strong> Based on authentic prayers for rain (Istisqa).</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>90. Asking for Rain (Salat al-Istisqa)</h2>
+
+<div class="arabic">
+اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا
+</div>
+
+<div class="trans">
+Allahumma aghithna, Allahumma aghithna, Allahumma aghithna.
+</div>
+
+<div class="translation">
+O Allah, send us rain. O Allah, send us rain. O Allah, send us rain.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 1013; Sahih Muslim 897</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+<!-- ==========================
+PART 10 (Duas 91–100)
+Paste inside: <div class="grid" id="duaList">
+========================== -->
+
+<div class="card">
+<h2>91. During Fear</h2>
+
+<div class="arabic">
+حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ
+</div>
+
+<div class="trans">
+Hasbunallahu wa ni'mal Wakeel.
+</div>
+
+<div class="translation">
+Allah is Sufficient for us, and He is the Best Disposer of affairs.
+</div>
+
+<p><strong>Reference:</strong> Surah Aal 'Imran (3:173)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>92. During Happiness</h2>
+
+<div class="arabic">
+الْحَمْدُ لِلَّهِ
+</div>
+
+<div class="trans">
+Alhamdu lillah.
+</div>
+
+<div class="translation">
+All praise is for Allah.
+</div>
+
+<p><strong>Reference:</strong> Praising Allah is encouraged throughout the Qur'an and Sunnah.</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>93. When Seeing Something Beautiful</h2>
+
+<div class="arabic">
+اللَّهُمَّ بَارِكْ لَهُ
+</div>
+
+<div class="trans">
+Allahumma barik lahu.
+</div>
+
+<div class="translation">
+O Allah, bless it (or bless him/her).
+</div>
+
+<p><strong>Reference:</strong> Musnad Ahmad – The Prophet ﷺ instructed making du'a for blessing to protect from the evil eye.</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>94. When Hearing Good News</h2>
+
+<div class="arabic">
+الْحَمْدُ لِلَّهِ الَّذِي بِنِعْمَتِهِ تَتِمُّ الصَّالِحَاتُ
+</div>
+
+<div class="trans">
+Alhamdu lillahil-ladhi bini'matihi tatimmus-salihat.
+</div>
+
+<div class="translation">
+All praise is for Allah by Whose favor righteous deeds are completed.
+</div>
+
+<p><strong>Reference:</strong> Sunan Ibn Majah 3803</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>95. When Facing a Difficulty</h2>
+
+<div class="arabic">
+لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ
+</div>
+
+<div class="trans">
+La hawla wa la quwwata illa billah.
+</div>
+
+<div class="translation">
+There is no power and no strength except through Allah.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 6409; Sahih Muslim 2704</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>96. When Angry</h2>
+
+<div class="arabic">
+أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ
+</div>
+
+<div class="trans">
+A'udhu billahi minash-Shaytanir-Rajim.
+</div>
+
+<div class="translation">
+I seek refuge in Allah from Satan, the accursed.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 6115; Sahih Muslim 2610</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>97. Before Speaking</h2>
+
+<div class="arabic">
+رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ۝ وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي ۝ يَفْقَهُوا قَوْلِي
+</div>
+
+<div class="trans">
+Rabbi ishrah li sadri, wa yassir li amri, wahlul 'uqdatan min lisani, yafqahu qawli.
+</div>
+
+<div class="translation">
+My Lord, expand my chest, ease my task for me, untie the knot from my tongue so that people may understand my speech.
+</div>
+
+<p><strong>Reference:</strong> Surah Ta-Ha (20:25–28)</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>98. Before Beginning Any Good Deed</h2>
+
+<div class="arabic">
+بِسْمِ اللَّهِ
+</div>
+
+<div class="trans">
+Bismillah.
+</div>
+
+<div class="translation">
+In the Name of Allah.
+</div>
+
+<p><strong>Reference:</strong> Beginning good actions with the Name of Allah is from the Sunnah.</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>99. Daily Remembrance (Morning & Evening Adhkar)</h2>
+
+<div class="arabic">
+لَا إِلٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
+</div>
+
+<div class="trans">
+La ilaha illallahu wahdahu la sharika lah, lahul mulku wa lahul hamdu, wa Huwa 'ala kulli shay'in Qadir.
+</div>
+
+<div class="translation">
+There is no god except Allah alone without partner. His is the dominion, His is all praise, and He has power over everything.
+</div>
+
+<p><strong>Reference:</strong> Sahih al-Bukhari 3293; Sahih Muslim 2691</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<div class="card">
+<h2>100. Comprehensive Dua for Goodness in this World and the Hereafter</h2>
+
+<div class="arabic">
+رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ
+</div>
+
+<div class="trans">
+Rabbana atina fid-dunya hasanah wa fil-akhirati hasanah wa qina 'adhaban-nar.
+</div>
+
+<div class="translation">
+Our Lord, grant us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.
+</div>
+
+<p><strong>Reference:</strong> Surah Al-Baqarah (2:201); Sahih al-Bukhari 6389</p>
+
+<button onclick="favorite(this)">❤️ Favorite</button>
+</div>
+
+
+<script>
+
+const search=document.getElementById("search");
+
+search.addEventListener("keyup",function(){
+
+let value=this.value.toLowerCase();
+
+let cards=document.querySelectorAll(".card");
+
+cards.forEach(card=>{
+
+let text=card.innerText.toLowerCase();
+
+card.style.display=text.includes(value) ? "block":"none";
+
+});
+
+});
+
+function favorite(btn){
+
+if(btn.innerHTML=="❤️ Favorite"){
+
+btn.innerHTML="✅ Added";
+
+btn.style.background="green";
+
+}else{
+
+btn.innerHTML="❤️ Favorite";
+
+btn.style.background="#0b7a5a";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

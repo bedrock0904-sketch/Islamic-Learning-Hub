@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Tasbeeh Counter</title>
+<link rel="stylesheet" href="tasbeeh.css">
+</head>
+
+
+
+<body>
+
+<div class="container">
+
+    <a href="index.html" class="home-btn">🏠 Home</a>
+
+<h1>📿 Digital Tasbeeh Counter</h1>
+
+<select id="targetSelect">
+<option value="33">SubhanAllah (33)</option>
+<option value="33">Alhamdulillah (33)</option>
+<option value="34">Allahu Akbar (34)</option>
+<option value="33">La ilaaha illallh</option>
+<option value="50">Darood Shareef</option>
+<option value="100">Astaghfirullah</option>
+<option value="99">99 Times</option>
+<option value="100">100 Times</option>
+</select>
+
+<h2 id="counter">0</h2>
+
+<p>Target: <span id="target">33</span></p>
+
+<div class="progress">
+<div id="progressBar"></div>
+</div>
+
+<button class="count" onclick="countTasbeeh()">+ Count</button>
+
+<div class="buttons">
+<button onclick="undoCount()">Undo</button>
+<button onclick="resetCount()">Reset</button>
+</div>
+
+<p id="message"></p>
+
+</div>
+
+<script src="tasbeeh.js"></script>
+
+</body>
+</html>
